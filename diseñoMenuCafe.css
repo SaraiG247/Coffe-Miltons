@@ -1,0 +1,688 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff;
+  color: #3b2a1a;
+}
+
+.decoracion-izquierda {
+  position: absolute;        
+  top: -150px;             
+  left: -80px;           
+  width: 450px;             
+  opacity: 0.25;             
+  z-index: 0;               
+  pointer-events: none;      
+}
+
+/* línea vertical debajo del circulo o espiral */
+.decoracion-linea {
+  position: absolute;
+  left: 50%;                
+  top: 600px;                 
+  transform: translateX(-50%);
+  width: 1.9px;               
+  height: 200px;             
+  background-color: #000;     
+  border-radius: 2px;
+}
+
+.Seccion-principal {
+ background-image: url('imagenes/papelArrugado.webp');
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: #d9d8d9;
+  padding-bottom: 60px;
+}
+
+/* Navbar sin fondo propio */
+.navegacion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+}
+
+.SeccPriMenu {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #3b2a1a;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navegacion .logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: bold;
+  color: #3b2a1a;
+}
+
+.navegacion nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #3b2a1a;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navegacion nav a:hover {
+  color: #ffffff;
+  background-color: #3e2e20;
+    padding: 5px 15px;
+}
+
+/* seccion dentro del mismo fondo */
+.Seccion-uno{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 80px;
+}
+
+.SeccionU-text p {
+    font-family: 'Playfair Display', serif;
+    font-size: 50px;
+    color: #000000;
+}
+
+.SeccionU-text span {
+    font-family: 'Playfair Display', serif;
+    padding-left: 140px;
+    color: #000000;
+    font-size: 50px;
+}
+
+.SeccionU-img img {
+  width: 600px;
+  height: 500px;
+  max-width: 100%;
+}
+
+.decoracion-centro {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px; 
+  margin-top: 40px; 
+}
+
+.decoracion-centro .punto {
+  width: 10px;
+  height: 10px;
+  background-color: #3b2314; 
+  border-radius: 50%;
+}
+
+.decoracion-centro .linea {
+  width: 80px;
+  height: 8px;
+  background-color: #3b2314; 
+  border-radius: 5px;
+}
+
+
+/* MENU CATEGORIA */
+.SeccionDos-category {
+  text-align: center;
+  padding: 25px 0;
+}
+
+.SeccionDos-category a {
+  margin: 0 25px;
+  text-decoration: none;
+  color: #000000;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.SeccionDos-category a:hover {
+  color: #000000;
+  font-size: 20px;
+  font-weight: bold;
+  background-image: url(imagenes/cafe-icono.png);
+  background-repeat: no-repeat;
+  background-position: left center;
+  background-size: 80px; 
+}
+
+/* SECCIÓN DE CAFÉ */
+.infoCafe {
+  display: flex;
+  align-items: center;
+  gap: 200px;
+  padding: 30px;
+}
+
+.infoCafe-img img {
+  margin-left: 40px;
+  width: 450px;
+  max-width: 100%;
+}
+
+/* Texto principal */
+.infoCafe-text {
+  max-width: 400px;
+  color: #3b2314;
+  
+}
+
+.infoCafe-text h3 {
+  font-size: 1.6em;
+  margin-bottom: 10px;
+}
+
+/* Línea de rayos + precio */
+.precioLinea {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.precioLinea .rayos {
+  font-size: 1.3em;
+  color: #b87b46;
+}
+
+.precioLinea h4 {
+  font-size: 1.4em;
+  color: #3b2314;
+  font-weight: bold;
+  padding-left: 8px;
+}
+
+/* Descripción */
+.infoCafe-text p {
+  font-size: 1em;
+  line-height: 1.5;
+  color: #5c4630;
+  margin-bottom: 25px;
+}
+
+/* Botón + control de cantidad */
+.acciones {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.btn-add {
+  background-color: #b87b46;
+  color: white;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+.btn-add:hover {
+  background-color: #3b2314;
+}
+
+/* Control de cantidad */
+.cantidad {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #3b2314;
+  border-radius: 10px;
+  background-color: #3b2314;
+  overflow: hidden;
+}
+
+.btn-cant {
+  background-color: transparent;
+  border: none;
+  font-size: 1.2em;
+  color: #ffffff;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-cant:hover {
+  background-color: #b87b46;
+  color: white;
+}
+
+#cantidad {
+  padding: 0 10px;
+  font-size: 1.1em;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* SECCIÓN BENEFICIOS */
+.seccion-beneficios {
+  padding: 60px 80px;
+  background-color: #e8e8e8;
+}
+
+.beneficios-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 50px;
+  gap: 40px;
+}
+
+.beneficios-header h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  color: #2c2c2c;
+  line-height: 1.2;
+  flex: 0 0 auto;
+}
+
+.beneficios-header p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.6;
+  max-width: 400px;
+  text-align: left;
+  margin-left: auto;
+}
+
+.beneficios-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.beneficio-card {
+  padding: 50px 40px;
+  background-color: #3d2817;
+  border-radius: 20px;
+  text-align: center;
+  flex: 1;
+  min-width: 250px;
+  max-width: 320px;
+  transition: transform 0.3s ease;
+}
+
+.beneficio-card:hover {
+  transform: translateY(-10px);
+}
+
+.beneficio-card.highlighted {
+  background-color: #d4945f;
+}
+
+.beneficio-icono {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 25px;
+  display: block;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+.beneficio-card h4 {
+  font-size: 18px;
+  color: #fff;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* */
+.popular{
+  background:#fff;
+  text-align:center;
+  padding: 60px 10px;                 
+}
+
+.popular h3{
+  font-family:'Playfair Display', serif;
+  letter-spacing:.5px;
+  font-size:32px;
+  margin: 0 0 80px 0;                 
+}
+
+/* cartas 4 columnas */
+.cartas{
+  display:grid;
+  grid-template-columns: repeat(4, minmax(220px, 1fr));
+  gap:28px;
+  max-width:1200px;
+  padding: 150px;
+  margin: 0 auto;
+}
+
+/* Tarjeta 1 */
+.pf-card{
+  --pf-top-h: 170px;
+  --pf-img-w: 110%;
+  --pf-img-bottom:-24px;
+  background: transparent;           
+  border-radius:18px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.06);
+  overflow: visible;
+  position: relative;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.pf-card:hover .pf-body{
+  background: #e8ab62;                
+}
+
+.pf-card:hover{
+  transform: translateY(-6px);
+}
+
+/* etiqueta Chocolate */
+.pf-etiquetas{
+  position:absolute;
+  top:-190px;
+  left:50%;
+  transform: translateX(-50%);
+  background:#e8ab62;       
+  color:#3b2314;
+  font-weight:600;
+  font-size:13px;
+  padding:6px 14px;
+  border-radius:6px;
+  z-index:3;
+}
+
+/* Bloque café superior  */
+.pf-top{
+  height: var(--pf-top-h);
+  background:#3b2314;       
+  border-radius:18px 18px 0 0;
+  position:relative;
+}
+
+/* Vaso centrado que sobresale */
+.pf-top img{
+  position:absolute;
+  left:50%;
+  bottom: var(--pf-img-bottom);
+  transform: translateX(-50%);
+  width: var(--pf-img-w);
+  height: 360px;
+  display:block;
+  pointer-events:none;
+  user-select:none;
+  filter: drop-shadow(0 10px 18px rgba(0,0,0,.15));
+}
+
+/* Cuerpo de la tarjeta */
+.pf-body{
+  background:#ffffff;                 
+  border-radius: 0 0 18px 18px;       
+  padding: 22px 18px 18px;
+  text-align:left;
+  transition: background-color .25s ease;  
+}
+
+.pf-body h4{
+  font-family:'Playfair Display', serif;
+  font-size:14px;                 
+  line-height:1.35;
+  color:#2b2b2b;
+  margin: 6px 0 14px;
+}
+
+/* Precio con el botón */
+.pf-meta{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.pf-price{
+  font-size:13px;
+  color:#2b2b2b;
+}
+
+/* Botón con borde */
+.pf-btn{
+  background:#fff;
+  color:#3b2314;
+  border:1.6px solid #3b2314;
+  padding:8px 16px;
+  border-radius:6px;
+  font-weight:600;
+  font-size:12px;
+  cursor:pointer;
+  transition: background .2s ease, color .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+
+.pf-btn:hover{
+  background:#3b2314;
+  color:#fff;
+  box-shadow: 0 6px 14px rgba(59,35,20,.25);
+  transform: translateY(-1px);
+}
+
+/* icono se punto – línea – punto */
+.popular-adorno{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:10px;
+  margin-top:26px;
+}
+.popular-adorno .punto{
+  width:10px; height:10px; border-radius:50%; background:#3b2314;
+}
+.popular-adorno .linea{
+  width:80px; height:8px; border-radius:6px; background:#3b2314;
+}
+
+
+/* seccion de suscribe */
+.subscribe {
+  background-color: #f0f0f0;
+  padding: 40px 80px 60px;
+}
+
+.subscribe-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap; /* la etiqueta sirve para que los elementos se ajusten en pantallas pequeñas */
+}
+
+/* Texto */
+.subscribe-text {
+  flex: 1;
+  min-width: 280px;
+  padding: 10px;
+}
+
+.subscribe-text h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+  color: #1a1a1a;
+  margin-bottom: 100px;
+  text-align: left;
+}
+
+.subscribe-text p {
+  font-size: 15px;
+  color: #333;
+  line-height: 1.6;
+  text-align: left;
+  margin-bottom: 100px;
+}
+
+/* Caja de suscripción */
+.subscribe-box {
+  display: flex;
+  align-items: center;
+  background-color: #3b2314; 
+  border-radius: 10px;
+  padding: 10px;
+  max-width: 500px;
+  overflow: hidden;
+}
+
+/* Input dentro del contenedor café */
+.subscribe-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent; 
+  color: #fff;
+  font-size: 14px;
+  padding: 12px 18px;
+}
+
+.subscribe-box input::placeholder {
+  color: #cfcfcf;
+}
+
+/* Botón unido al mismo contenedor */
+.subscribe-box button {
+  background-color: #e8ab62; 
+  color: #1a1a1a;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.subscribe-box button:hover {
+  background-color: #e8ab62;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* Imagen derecha */
+.subscribe-image {
+  flex: 1;
+  min-width: 280px;
+  display: flex;
+  justify-content: center;
+}
+
+.subscribe-image img {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+}
+
+
+/* FOOTER  */
+.site-footer{       
+
+  background: #361e19;
+  color: #e9dfd3;
+  padding: 64px 28px 28px;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+
+.footer-inner{
+  max-width: 1200px;
+  margin: 0 auto 28px;
+  display: grid;
+  grid-template-columns: 1.2fr .3fr .3fr .9fr; 
+  gap: 40px;
+  align-items:flex-start;
+}
+
+/* Col 1: Marca */
+.footer-brand h3{
+  font-family: 'Playfair Display', serif;
+  font-weight: 800;
+  letter-spacing:.5px;
+  font-size: 32px;
+  margin: 0 0 16px;
+}
+
+.footer-brand p{
+  color: #cbb6a1;
+  line-height: 1.7;
+  font-size: 14px;
+  margin: 0;
+  max-width: 520px;
+}
+
+/* Encabezados de columna */
+.footer-col h4{
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  margin: 0 0 14px;
+}
+
+.footer-col ul{
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-col li{
+  margin: 10px 0;
+  color: #cbb6a1;
+  font-size: 14px;
+}
+
+.footer-col a{
+  color: #cbb6a1;
+  text-decoration: none;
+}
+.footer-col a:hover{
+  color: #e9dfd3;
+  text-decoration: underline;
+}
+
+/* Contactos-iconos */
+.contact-list li{
+  position: relative;
+  padding-left: 28px;
+}
+.contact-list li::before{
+  content:"";
+  position:absolute;
+  left:0; top:2px;
+  width:18px; height:18px;
+  border:1.6px solid #cbb6a1;
+  border-radius:50%;
+  opacity:.9;
+}
+
+.contact-list li::after{
+  content:"";
+  position:absolute;
+  left:6px; top:8px;
+  width:6px; height:6px;
+  background: #cbb6a1;
+  border-radius:50%;
+}
+
+.footer-divider{
+  border: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #a38366, transparent);
+  margin: 18px 0 22px;
+  opacity: .6;
+}
+
+.footer-copy{
+  text-align: center;
+  font-size: 13px;
+  color: #cbb6a1;
+  margin: 0;
+}
+
+
+

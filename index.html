@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Milton's Coffee</title>
+  <link rel="stylesheet" href="diseñoMenuCafe.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"> <!-- link para poder poner iconos -->
+
+</head>
+<body>
+ <!--Sección principal-->
+<section class="Seccion-principal">
+  <div class="decoracion-izquierda">
+    <img src="imagenes/espiral.png" alt="Decoración círculos">
+    <span class="decoracion-linea"></span>
+  </div>
+
+  <!--Navegación-->
+  <header class="navegacion">
+    <div class="logo">LOGO</div>
+    <nav>
+      <a class="SeccPriMenu">Home</a>
+      <a class="SeccPriMenu">Menu</a>
+      <a class="SeccPriMenu">Deals</a>
+      <a class="SeccPriMenu">Favourite</a>
+      <i class="fa-solid fa-cart-shopping"></i> <!-- Icono de carrito de compras -->
+    </nav>
+  </header>
+
+  <!--SeccionUno-->
+  <div class="Seccion-uno">
+    <div class="SeccionU-text">
+      <p>IT'S A BREAK<br>WITH <strong>COFFEE</strong></p><br><span><strong>COFFEE</strong></span><br><span><strong>COFFEE</strong></span><br><span>COFFEE</span><br><span>COFFEE</span>
+    </div>
+    <div class="SeccionU-img">
+      <img src="imagenes/cafe-banner.png" alt="Café">
+    </div>
+  </div>
+  <div class="decoracion-centro">
+  <span class="punto"></span>
+  <span class="linea"></span>
+  <span class="punto"></span>
+</div>
+
+</section>
+
+
+  <!--SeccionDosMenu-->
+  <section class="SeccionDos-category">
+    <a>COFFEE</a><span>|</span>
+    <a>ICE TEA</a><span>|</span>
+    <a>BEVERAGE</a><span>|</span>
+    <a>JUICES</a>
+    
+  </section>
+
+  <!-- Informacion de cafe -->
+<section class="infoCafe">
+  <div class="infoCafe-img">
+    <img src="imagenes/producto1.png" alt="Milton’s Choco Coffee">
+  </div>
+
+  <div class="infoCafe-text">
+    <h3>MILTON’S CHOCO COFFEE</h3>
+
+    <div class="precioLinea">
+      <span class="rayos">⚡⚡⚡⚡⚡</span>
+      <h4>$1.12</h4>
+    </div>
+
+    <p>Chocolate coffee, also known as a mocha, is a 
+      delightful drink that combines the rich flavors of 
+      chocolate with the invigorating taste of coffee. 
+      This classic combination can be enjoyed hot or 
+      cold, and is customizable to your preference.</p>
+
+    <div class="acciones">
+      <div class="cantidad">
+        <button class="btn-cant" id="decrease">+</button>
+        <span id="cantidad">1</span>
+        <button class="btn-cant" id="increase">-</button>
+      </div>
+      <button class="btn-add">ADD TO CARD</button>
+    </div>
+  </div>
+</section>
+
+  <!--BENEFICIOS-->
+<section class="seccion-beneficios">
+  <div class="beneficios-header">
+    <h2>The Best Taste<br>From The Process</h2>
+    <p>Coffee goes from cherry on a tree to cup in three 
+      steps: pick & process the fruit, roast the beans
+      for flavor, and brew the grounds for that perfect 
+      cup.</p>
+  </div>
+  
+  <div class="beneficios-container">
+    <div class="beneficio-card">
+      <img src="imagenes/iconomano.png" alt="Hand Roasted" class="beneficio-icono">
+      <h4>Hand Roasted</h4>
+    </div>
+    
+    <div class="beneficio-card highlighted">
+      <img src="imagenes/iconovaso.png" alt="Direct Trade" class="beneficio-icono">
+      <h4>Direct Trade</h4>
+    </div>
+    
+    <div class="beneficio-card">
+      <img src="imagenes/granoscafe.png" alt="Organic Taste" class="beneficio-icono">
+      <h4>Organic Taste</h4>
+    </div>
+  </div>
+</section>
+
+ <!--Cafes populares-->
+<section class="popular">
+  <h3>OUR POPULAR FLAVOUR</h3>
+
+  <div class="cartas">
+    <!-- carta 1 -->
+    <article class="pf-card">
+      <span class="pf-etiquetas">Chocolate</span>
+      <div class="pf-top">
+        <img src="imagenes/PresentacionCafe.png" alt="Hand Roasted Hot Chocolate With Milk">
+      </div>
+      <div class="pf-body">
+        <h4>Hand Roasted Hot Chocolate With Milk.</h4>
+        <div class="pf-meta">
+          <span class="pf-price">$1.2</span>
+          <button class="pf-btn" type="button">ADD TO CART</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- carta 2 -->
+    <article class="pf-card">
+      <span class="pf-etiquetas">Chocolate</span>
+      <div class="pf-top">
+        <img src="imagenes/PresentacionCafe.png" alt="Hand Roasted Hot Chocolate With Milk">
+      </div>
+      <div class="pf-body">
+        <h4>Hand Roasted Hot Chocolate With Milk.</h4>
+        <div class="pf-meta">
+          <span class="pf-price">$1.2</span>
+          <button class="pf-btn" type="button">ADD TO CART</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- carta 3 -->
+    <article class="pf-card">
+      <span class="pf-etiquetas">Chocolate</span>
+      <div class="pf-top">
+        <img src="imagenes/PresentacionCafe.png" alt="Hand Roasted Hot Chocolate With Milk">
+      </div>
+      <div class="pf-body">
+        <h4>Hand Roasted Hot Chocolate With Milk.</h4>
+        <div class="pf-meta">
+          <span class="pf-price">$1.2</span>
+          <button class="pf-btn" type="button">ADD TO CART</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- carta 4 -->
+    <article class="pf-card">
+      <span class="pf-etiquetas">Chocolate</span>
+      <div class="pf-top">
+        <img src="imagenes/PresentacionCafe.png" alt="Hand Roasted Hot Chocolate With Milk">
+      </div>
+      <div class="pf-body">
+        <h4>Hand Roasted Hot Chocolate With Milk.</h4>
+        <div class="pf-meta">
+          <span class="pf-price">$1.2</span>
+          <button class="pf-btn" type="button">ADD TO CART</button>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <!--icono -.- -->
+  <div class="popular-adorno">
+    <span class="punto"></span>
+    <span class="linea"></span>
+    <span class="punto"></span>
+  </div>
+</section>
+
+
+  <!-- SUBSCRIBE SECTION -->
+<section class="subscribe">
+  <div class="subscribe-content">
+    <div class="subscribe-text">
+      <h3>Get New Updates And Discount Offers.</h3>
+      <p>Score deals and stay ahead! Get notified of new arrivals, discounts, and offers by signing up for updates.</p>
+
+      <div class="subscribe-box">
+        <input type="email" placeholder="Your Email..." required>
+        <button>SUBSCRIBE</button>
+      </div>
+    </div>
+
+    <div class="subscribe-image">
+      <img src="imagenes/BolsaDeCafe.png" alt="Coffee Bag and Cup">
+    </div>
+  </div>
+</section>
+
+
+  <!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <!-- Col 1: Marca + texto -->
+    <div class="footer-brand">
+      <h3>MILTON’S</h3>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+        Integer consequat libero non libero dignissim, sed euismod 
+        lectus convallis. Nulla facilisi. Sed consectetur nulla nec 
+        tortor convallis, nec ultricies purus malesuada. Sed 
+        eleifend, nisi a lacinia congue, leo velit gravida turpis, eu 
+        tincidunt odio lacus ac justo.
+      </p>
+    </div>
+
+    <!-- Col 2: Page -->
+    <nav class="footer-col">
+      <h4>Page</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Menu</a></li>
+        <li><a href="#">Deals</a></li>
+        <li><a href="#">Favourite</a></li>
+      </ul>
+    </nav>
+
+    <!-- Col 3: Links -->
+    <nav class="footer-col">
+      <h4>Links</h4>
+      <ul>
+        <li><a href="#">Facebook</a></li>
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">Pintrest</a></li>
+        <li><a href="#">Linkedin</a></li>
+      </ul>
+    </nav>
+
+    <!-- Col 4: Contactos -->
+    <div class="footer-col">
+      <h4>Contacts</h4>
+      <ul class="contact-list">
+        <li class="ic-home">House No 123, Street, City</li>
+        <li class="ic-phone">+23 4567 8910</li>
+        <li class="ic-mail">yourcompanyemail.com</li>
+        <li class="ic-web">www.yourwebsitename.com</li>
+      </ul>
+    </div>
+  </div>
+
+  <hr class="footer-divider">
+
+  <p class="footer-copy">All copyrights are reserved by YourCompanyName</p>
+</footer>
+
+</body>
+</html>
